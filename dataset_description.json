@@ -1,0 +1,23 @@
+{
+  "Name": "NAPLab MOV AAD EEG Dataset (HuggingFace)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "NAPLab"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/naplabdataset/mov_aad",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}
