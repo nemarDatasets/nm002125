@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: A Large-Scale Multimodal Dataset for Auditory Attention Decoding During Moving Conversations",
-  "description": "MOV-AAD is a large-scale multimodal dataset for auditory attention decoding during moving conversations, collected by the Neural Acoustic Processing Lab at Columbia University. This release contains the EEG portion: one continuous 64-channel BrainVision recording at 1200 Hz for each of 50 participants. It supports research on decoding attentional focus to speech in dynamic, naturalistic listening settings.",
-  "methods_description": "64-channel EEG was recorded continuously at 1200 Hz with a BrainVision system, one recording per participant (task-movaad). The upstream experiment also recorded synchronized physiological and behavioral modalities, which are not included in this release. Written informed consent was obtained and the protocol was approved by the Columbia University IRB.",
+  "description": "MOV-AAD is a large-scale multimodal dataset for auditory attention decoding during moving conversations, recorded by the Neural Acoustic Processing Lab at Columbia University. This release contains the EEG portion, with one continuous 64-channel BrainVision recording at 1200 Hz for each of 50 participants. It supports research on decoding attended speakers from neural activity in naturalistic, dynamic listening settings.",
+  "methods_description": "64-channel EEG was recorded continuously at 1200 Hz in BrainVision format for each of 50 participants during a moving-conversation auditory attention task. The upstream experiment also recorded synchronized physiological and behavioral modalities, which are not included in this release. Written informed consent was obtained and the protocol was approved by the Columbia University IRB.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "speech perception"
     },
     {
-      "term": "multimodal"
+      "term": "naturalistic listening"
     },
     {
       "term": "Attention",
@@ -80,5 +80,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "abfb040d608e82b9d8327b7ccb19f399959e502930187fca086da9c083212072"
+  "source_hash": "9f0f082f32012e5e981843c7f2913994c0068b12fa1898a16f63aeeee1210810"
 }
