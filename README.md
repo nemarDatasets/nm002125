@@ -157,4 +157,4 @@ This layout lists the dataset files and directories present in this release. Eac
 
 Each subject directory contains its matching `sub-NN_scans.tsv` and `eeg/` directory. Each `eeg/` directory contains the matching `sub-NN_task-movaad_channels.tsv`, `sub-NN_task-movaad_eeg.eeg`, `sub-NN_task-movaad_eeg.json`, `sub-NN_task-movaad_eeg.vhdr`, and `sub-NN_task-movaad_eeg.vmrk` files for that subject.
 
-There are no `code/` or `sourcedata/` directories and no additional sessions in this release.
+There are no processing scripts or sourcedata directories and no additional sessions in this release.
