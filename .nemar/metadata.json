@@ -1,17 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": {
-    "NAPLab": {}
-  },
-  "title": "NAPLab MOV AAD EEG Dataset (HuggingFace)",
+  "title": "MOV-AAD: A Large-Scale Multimodal Dataset for Auditory Attention Decoding During Moving Conversations",
+  "description": "MOV-AAD is a multimodal dataset for auditory attention decoding during moving conversations, recorded by the Neural Acoustic Processing Lab at Columbia University. This release contains the continuous 64-channel EEG recordings, sampled at 1200 Hz, from 50 participants in BIDS format. It supports research on decoding attended speakers from neural signals in naturalistic, dynamic listening settings.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "authors": {
+    "NAPLab": {},
+    "Xiaomin He": {},
+    "Vishal Choudhari": {},
+    "Tristan J. Spratt": {},
+    "Aarya Raghavan": {},
+    "Richard T. Lee": {},
+    "Nima Mesgarani": {}
+  },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory attention decoding"
+    },
+    {
+      "term": "moving conversations"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm002125",
@@ -32,7 +58,17 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.21437/Interspeech.2026-3556",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
   ],
   "sizes": [
     "36.02 GB (102 files)"
@@ -46,20 +82,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG recordings from the NAPLab MOV auditory attention decoding (AAD) dataset, organized in BIDS format with MNE-BIDS. The data were originally distributed through HuggingFace and are shared under a CC-BY-4.0 license to support research on decoding auditory attention from neural signals.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "auditory attention decoding"
-    },
-    {
-      "term": "auditory attention"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "b23689b476c4f63e18f026682b1e39e5ed32cf3fd236d7e80b15a75c9375e851"
+  "methods_description": "Continuous 64-channel EEG was recorded with a BrainVision system at 1200 Hz, one recording per participant (task-movaad). Written informed consent was obtained and the protocol was approved by the Columbia University IRB.",
+  "source_hash": "35551a29e92c015f61b9441c7125e402d7199fb41a58484496859b094589d278"
 }
