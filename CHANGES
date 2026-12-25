@@ -1,2 +1,5 @@
+1.0.3	2026-12-25
+  - Correct the MOV-AAD source URL, title, acquisition system and ethics quotations. Document the multi-conversation EEG subset and refresh NeuralReport.
+
 1.0.2	2026-12-20
   - Curated dataset metadata, provenance, ethics statement, README, and official license for Gate v3.0.

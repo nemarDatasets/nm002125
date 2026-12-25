@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `[Unspecified]`.
+Automated signal quality and feasibility summary for `MOV-AAD: Multimodal Auditory Attention Dataset`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

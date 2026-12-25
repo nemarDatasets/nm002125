@@ -1,5 +1,5 @@
 {
-  "Name": "MOV-AAD: A Large-Scale Multimodal Dataset for Auditory Attention Decoding During Moving Conversations",
+  "Name": "MOV-AAD: Multimodal Auditory Attention Dataset",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
@@ -14,22 +14,23 @@
     {
       "Name": "MNE-BIDS",
       "Version": "0.20.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "BrainVision export of the multi-conversation EEG trials as one time series per participant."
     }
   ],
   "License": "CC-BY-4.0",
   "EthicsApprovals": [
-    "The study protocol was approved by the Institutional Review Board of the authors' university (Columbia University); written informed consent was obtained from all participants."
+    "The study protocol was approved by the Institutional Review Board of the authors’ university.",
+    "Written informed consent was obtained prior to participation, and all participants were compensated."
   ],
   "SourceDatasets": [
     {
-      "URL": "https://huggingface.co/datasets/naplabdataset/mov_aad",
+      "URL": "https://huggingface.co/datasets/naplabdataset/mov-aad",
       "Version": "4d334ac8268cf38d5e2e8156070afbd32c7476fd"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.21437/Interspeech.2026-3556",
-    "https://github.com/naplab/MOV-AAD"
+    "https://doi.org/10.21437/Interspeech.2026-3556"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
