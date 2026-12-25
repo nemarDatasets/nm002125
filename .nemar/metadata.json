@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "MOV-AAD: A Large-Scale Multimodal Dataset for Auditory Attention Decoding During Moving Conversations",
-  "description": "MOV-AAD is a large-scale multimodal dataset for auditory attention decoding during moving conversations, recorded by the Neural Acoustic Processing Lab at Columbia University. This release contains the EEG portion, with one continuous 64-channel BrainVision recording at 1200 Hz for each of 50 participants. It supports research on decoding attended speakers from neural activity in naturalistic, dynamic listening settings.",
-  "methods_description": "64-channel EEG was recorded continuously at 1200 Hz in BrainVision format for each of 50 participants during a moving-conversation auditory attention task. The upstream experiment also recorded synchronized physiological and behavioral modalities, which are not included in this release. Written informed consent was obtained and the protocol was approved by the Columbia University IRB.",
+  "title": "MOV-AAD: Multimodal Auditory Attention Dataset",
+  "description": "MOV-AAD is a multimodal auditory attention decoding dataset. This release contains the raw 64-channel EEG from the multi-conversation condition, in which 50 participants attended to one moving conversation while ignoring a competing conversation and background noise. The recordings total about 35 hours, sampled at 1200 Hz and exported to BrainVision format.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with 64 channels and a 60 Hz hardware notch filter. Each participant has one continuous export of 56 trials from the multi-conversation task. The release contains only raw EEG, with no event markers and no separate baseline files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,13 @@
       "term": "auditory attention decoding"
     },
     {
+      "term": "selective attention"
+    },
+    {
       "term": "moving conversations"
     },
     {
-      "term": "speech perception"
-    },
-    {
-      "term": "naturalistic listening"
+      "term": "multi-talker speech"
     },
     {
       "term": "Attention",
@@ -46,16 +46,6 @@
       "identifier": "https://nemar.org/dataset/nm002125",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "10.21437/Interspeech.2026-3556",
@@ -80,5 +70,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "9f0f082f32012e5e981843c7f2913994c0068b12fa1898a16f63aeeee1210810"
+  "source_hash": "232fdf39e17d7f0cbb4595b337cebdb5e61cd313f309dbbf61d034bc7f31e0ca"
 }
