@@ -5,7 +5,7 @@
     "SamplingFrequency": 1200.0,
     "SoftwareFilters": "n/a",
     "RecordingDuration": 2518.0,
-    "RecordingType": "continuous",
+    "RecordingType": "discontinuous",
     "EEGReference": "n/a",
     "EEGGround": "n/a",
     "EEGPlacementScheme": "n/a",

@@ -1,6 +1,6 @@
 # MOV-AAD: Multimodal Auditory Attention Dataset
 
-This release contains the raw EEG from the MOV-AAD multi-conversation task in BrainVision format. Each of the 50 participants has one file series with 64 EEG channels at 1200 Hz. The 50 recordings contain 34.97 hours of EEG in total.
+This derivative dataset contains EEG from the MOV-AAD multi-conversation task in BrainVision format. The source provides the unprocessed EEG already cut into trials, and this release joins those trials into one recording per participant. Each of the 50 participants has one file series with 64 EEG channels at 1200 Hz. The 50 recordings contain 34.97 hours of EEG in total.
 
 ## Source
 
@@ -12,7 +12,7 @@ The source card credits Xiaomin He, Vishal Choudhari, Tristan J. Spratt, Aarya R
 
 The label `task-movaad` denotes the multi-conversation condition (MC). Participants attended to one moving conversation while ignoring another conversation and background noise. Participants also listened for repeated words. The export covers all 50 MATLAB recordings in `MC/MC_recordings`. The readme in that folder describes 28 trials per participant. In the pinned release, however, the `data/eeg_raw` array in each file contains 56 trial entries, consistent with the dataset card and the paper.
 
-Each BrainVision recording combines the trials into one 2,518-second stream. The marker files contain no trial boundaries, and the export includes no separate baseline files or sessions. File continuity does not imply uninterrupted acquisition.
+Each BrainVision recording combines the trials into one 2,518-second stream. Each `events.tsv` file gives the onset and duration of the 56 trials in that stream, taken from the lengths of the source `data.eeg_raw` arrays. The BrainVision marker files themselves contain no trial boundaries. Trials were joined end to end, so the signal can jump at each boundary, and the sidecars set `RecordingType` to `discontinuous`. The source stores a 3-second baseline for each trial in a separate `baseline_3s_data` field, which this release does not include.
 
 The first 100 samples across all 64 channels of each export match the corresponding source `data.eeg_raw` values after applying the BrainVision resolution. The source also provides a separate `eeg_processed` field with filtering, detrending and channel interpolation. This release excludes that field, other physiological signals, gaze, audio, trajectories, behavioral responses, source scripts and the repeated-sentence, localization and single-conversation tasks. The participant table contains study labels with demographic fields marked `n/a`.
 

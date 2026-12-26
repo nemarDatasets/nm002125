@@ -1,0 +1,22 @@
+{
+    "onset": {
+        "Description": "Start of the trial in the joined recording",
+        "Units": "s"
+    },
+    "duration": {
+        "Description": "Length of the trial's EEG segment in the source",
+        "Units": "s"
+    },
+    "sample": {
+        "Description": "Zero-based index of the first sample of the trial in the joined recording"
+    },
+    "trial_type": {
+        "Description": "Event category",
+        "Levels": {
+            "trial": "One multi-conversation listening trial"
+        }
+    },
+    "trial": {
+        "Description": "Trial index as stored in the source file (1-56)"
+    }
+}
