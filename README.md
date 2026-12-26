@@ -16,6 +16,10 @@ The 50 recordings contain 2,800 trials lasting 40 to 50 seconds each. Each Brain
 
 The source also provides a separate `eeg_processed` field with filtering, detrending and channel interpolation. This release excludes that field, other physiological signals, gaze, audio, trajectories, behavioral responses, source scripts and the repeated-sentence, localization and single-conversation tasks. The participant table contains study labels with demographic fields marked `n/a`.
 
+## File layout
+
+Start with `participants.tsv` and its column definitions in `participants.json`. Each participant directory contains a scans table and an `eeg/` directory. Open the BrainVision header (`.vhdr`) to load its signal file (`.eeg`) and marker file (`.vmrk`). The EEG JSON sidecar describes acquisition, and the channels table lists the 64 channels in recording order. For trial boundaries, read the participant’s events table together with `task-movaad_events.json` at the dataset root. The quality control report is in `derivatives/neuralreport/report.html`.
+
 ## Acquisition
 
 The investigators used a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. The export preserves the sampling rate. The acquisition reference is undocumented in the source materials reviewed and is marked `n/a`. Channel names are numbered in the export. The BrainVision header specifies a resolution of 0.1 µV per stored unit.

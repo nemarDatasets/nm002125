@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+  - Add a file layout guide for opening the EEG recordings, finding trial boundaries and reading the quality control report.
+
 1.0.6	2026-12-26
   - Describe the attention cue and button task, give the trial duration range and explain which events the EEG export includes.
 
