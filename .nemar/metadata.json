@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: Multimodal Auditory Attention Dataset",
-  "description": "MOV-AAD is a multimodal auditory attention decoding dataset. This release contains the raw 64-channel EEG from the multi-conversation condition, in which 50 participants attended to one moving conversation while ignoring a competing conversation and background noise. The recordings total about 35 hours, sampled at 1200 Hz and exported to BrainVision format.",
-  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with 64 channels and a 60 Hz hardware notch filter. Each participant has one continuous export of 56 trials from the multi-conversation task. The release contains only raw EEG, with no event markers and no separate baseline files.",
+  "description": "MOV-AAD is a multimodal auditory attention dataset. This release provides raw 64-channel EEG, recorded at 1200 Hz from 50 participants (about 35 hours in total), in BrainVision format. Participants attended to one moving conversation while ignoring a second conversation and background noise, and also listened for repeated words (multi-conversation condition). The EEG is intended for research on auditory attention decoding in complex multi-talker scenes.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. The 56 trial entries per participant were concatenated into a single continuous BrainVision recording of about 2,518 seconds. The export was converted from the source MATLAB raw EEG arrays using MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,21 +19,26 @@
       "term": "EEG"
     },
     {
-      "term": "auditory attention decoding"
+      "term": "auditory attention"
     },
     {
-      "term": "selective attention"
-    },
-    {
-      "term": "moving conversations"
+      "term": "attention decoding"
     },
     {
       "term": "multi-talker speech"
     },
     {
+      "term": "cocktail party"
+    },
+    {
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -70,5 +75,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "232fdf39e17d7f0cbb4595b337cebdb5e61cd313f309dbbf61d034bc7f31e0ca"
+  "source_hash": "97b12feb4571bfc003e72f14ddf822a22b7752323751c2dbf63ea5748d082ea6"
 }
