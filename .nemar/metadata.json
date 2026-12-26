@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: Multimodal Auditory Attention Dataset",
-  "description": "MOV-AAD is a multimodal auditory attention dataset. This release provides raw 64-channel EEG, recorded at 1200 Hz from 50 participants (about 35 hours in total), in BrainVision format. Participants attended to one moving conversation while ignoring a second conversation and background noise, and also listened for repeated words (multi-conversation condition). The EEG is intended for research on auditory attention decoding in complex multi-talker scenes.",
-  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. The 56 trial entries per participant were concatenated into a single continuous BrainVision recording of about 2,518 seconds. The export was converted from the source MATLAB raw EEG arrays using MNE-BIDS.",
+  "description": "A BIDS derivative release of EEG from the MOV-AAD multimodal auditory attention dataset, covering the multi-conversation task. It contains 64-channel EEG sampled at 1200 Hz from 50 participants, about 34.97 hours in total, in BrainVision format. Trials from the source were joined into one discontinuous recording per participant, with trial onsets and durations given in events files. Participants attended to one moving conversation while ignoring another conversation and background noise.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. In this release, the 56 unprocessed source trials per participant were concatenated end to end and exported with MNE-BIDS. The trial onsets and durations come from the source array lengths.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Xiaomin He": {},
     "Vishal Choudhari": {},
@@ -19,26 +19,19 @@
       "term": "EEG"
     },
     {
-      "term": "auditory attention"
+      "term": "auditory attention decoding"
     },
     {
-      "term": "attention decoding"
+      "term": "selective attention"
+    },
+    {
+      "term": "moving conversations"
     },
     {
       "term": "multi-talker speech"
     },
     {
-      "term": "cocktail party"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "BrainVision"
     }
   ],
   "related_identifiers": [
@@ -75,5 +68,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "97b12feb4571bfc003e72f14ddf822a22b7752323751c2dbf63ea5748d082ea6"
+  "source_hash": "d343d57a8e67307f7a33cc9e457ce72cc9c20aca35e6621b25bfcd2d9b496d6e"
 }
