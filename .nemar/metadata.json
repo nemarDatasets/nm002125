@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: Multimodal Auditory Attention Dataset",
-  "description": "A BIDS derivative release of EEG from the MOV-AAD multimodal auditory attention dataset, covering the multi-conversation task. It contains 64-channel EEG sampled at 1200 Hz from 50 participants, about 34.97 hours in total, in BrainVision format. Trials from the source were joined into one discontinuous recording per participant, with trial onsets and durations given in events files. Participants attended to one moving conversation while ignoring another conversation and background noise.",
-  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. In this release, the 56 unprocessed source trials per participant were concatenated end to end and exported with MNE-BIDS. The trial onsets and durations come from the source array lengths.",
+  "description": "A BIDS derivative of the MOV-AAD multimodal auditory attention dataset containing 64-channel EEG from 50 participants performing a multi-conversation attention task. Participants followed a target conversation among a competing, spatially moving conversation in background noise, and pressed a button at repeated words. Source trials were concatenated into one BrainVision recording per participant, totaling about 35 hours of EEG sampled at 1200 Hz.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. Participants followed the conversation that started first while a competing conversation began three seconds later, with both streams moving in space against background noise. Each participant's 56 trials (40-50 s each) were joined end to end into one discontinuous recording, with trial onsets and durations given in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,16 +22,20 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "selective attention"
+      "term": "multi-talker conversation"
     },
     {
-      "term": "moving conversations"
+      "term": "speech perception"
     },
     {
-      "term": "multi-talker speech"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
-      "term": "BrainVision"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -68,5 +72,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "d343d57a8e67307f7a33cc9e457ce72cc9c20aca35e6621b25bfcd2d9b496d6e"
+  "source_hash": "8879cf9a239d1fd51ebfd2bf88f2180166f0470c18d19268c39ad18224a3a86c"
 }
