@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: Multimodal Auditory Attention Dataset",
-  "description": "A derivative BIDS release of EEG from the MOV-AAD multimodal auditory attention dataset, covering the multi-conversation task. Fifty participants followed a target conversation while a competing, spatially moving conversation played against background noise. The export contains 64-channel EEG sampled at 1200 Hz, about 35 hours in total, with the source trials joined into one BrainVision recording per participant and trial boundaries given in events files.",
-  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter, using 64 channels. Participants followed the conversation that started first and pressed a button upon hearing a repeated word. A competing conversation began three seconds later, and both streams moved in space against background noise. Each participant completed 56 trials of 40 to 50 seconds, which were concatenated into one discontinuous recording.",
+  "description": "This derivative dataset provides EEG from the multi-conversation task of the MOV-AAD multimodal auditory attention dataset, exported to BrainVision format. It contains 50 participants with 64-channel EEG at 1200 Hz, totaling about 35 hours. Trials of 40-50 seconds were joined into one discontinuous recording per participant, with events marking trial boundaries. Participants followed a target conversation among a competing, spatially moving conversation in background noise and pressed a button when they heard a repeated word.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter, using 64 channels. Unprocessed trials from the source MATLAB files were concatenated into a single BrainVision recording per participant, with trial onsets and durations in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,13 +28,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
+      "term": "moving conversations"
+    },
+    {
       "term": "multi-talker speech"
     },
     {
-      "term": "moving sound sources"
-    },
-    {
-      "term": "BrainVision"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "267e23637682b08be131dccbb89d3c2f17e4de88162c0987282869d057cf6772"
+  "source_hash": "3ae5b220e9cd12a542ed7c5cac7d8c38b97985466116f0b3e144f67ec86e8f20"
 }
