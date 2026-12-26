@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: Multimodal Auditory Attention Dataset",
-  "description": "MOV-AAD is a multimodal auditory attention decoding dataset. This derivative release provides the unprocessed 64-channel EEG (1200 Hz) from the multi-conversation task for 50 participants, about 34.97 hours in total, in BrainVision format. Participants followed a target conversation while a competing conversation moved in space against background noise. The source's trials are joined into one discontinuous recording per participant, with trial onsets and durations given in the events files.",
-  "methods_description": "Participants followed the conversation that began first and pressed a button when they heard a repeated word in it. A competing conversation started three seconds later, and both streams moved in space against background noise. EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. The 56 trials of 40-50 seconds each per participant were concatenated end to end and exported with MNE-BIDS.",
+  "description": "MOV-AAD is a multimodal auditory attention dataset. This derivative release provides the unprocessed 64-channel EEG (1200 Hz) from the multi-conversation task for 50 participants, about 35 hours in total, in BrainVision format. Participants followed a target conversation that began first and pressed a button on hearing a repeated word, while a competing conversation moved in space against background noise. The source trials are joined into one discontinuous recording per participant, with trial boundaries given in the events tables.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. Each participant completed 56 trials of 40-50 seconds in a multi-conversation attention task. The trials were concatenated into one BrainVision recording per participant, and trial onsets and durations are given in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,16 +19,19 @@
       "term": "EEG"
     },
     {
-      "term": "auditory attention decoding"
+      "term": "auditory attention"
     },
     {
-      "term": "selective attention"
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     },
     {
       "term": "multi-talker speech"
     },
     {
-      "term": "moving sound sources"
+      "term": "cocktail party"
     },
     {
       "term": "BrainVision"
@@ -68,5 +71,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "336ccf984994c2e9415644c071d9420c9651ffd7e4fc1428fb16694a44d34e84"
+  "source_hash": "bf57cc13b7110f8d9bf471c047cbd7b8a1af55d47937606e8799ad268d46298b"
 }
