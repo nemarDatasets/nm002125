@@ -1,5 +1,15 @@
+1.0.4	2026-12-26
+  - Reconcile the multi-conversation trial count with the MATLAB files and describe the marker and timing limitations. Restore earlier release notes.
+
 1.0.3	2026-12-25
   - Correct the MOV-AAD source URL, title, acquisition system and ethics quotations. Document the multi-conversation EEG subset and refresh NeuralReport.
 
 1.0.2	2026-12-20
   - Curated dataset metadata, provenance, ethics statement, README, and official license for Gate v3.0.
+
+1.0.1	2026-12-20
+  - Clarify the README description of omitted scripts and source directories.
+
+1.0.0	2026-12-17
+  - Initial BIDS conversion and validation.
+  - On 2026-12-20, add the license text and revise the README and dataset metadata.
