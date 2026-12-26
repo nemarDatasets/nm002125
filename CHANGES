@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+  - Describe the attention cue and button task, give the trial duration range and explain which events the EEG export includes.
+
 1.0.5	2026-12-26
   - Add events files with the onset and duration of each trial, mark the joined recordings as discontinuous, set the dataset type to derivative because the source EEG is already cut into trials, and describe the trial boundaries and omitted baselines in the README.
 
