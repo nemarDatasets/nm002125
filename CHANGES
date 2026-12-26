@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+  - Link the license and multi-conversation files at the source revision. Explain how to extract trials by sample and interpret their timing.
+
 1.0.7	2026-12-26
   - Add a file layout guide for opening the EEG recordings, finding trial boundaries and reading the quality control report.
 

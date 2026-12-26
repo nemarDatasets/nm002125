@@ -6,6 +6,8 @@ This derivative dataset contains EEG from the MOV-AAD multi-conversation task in
 
 The [official MOV-AAD dataset](https://huggingface.co/datasets/naplabdataset/mov-aad) is available under CC BY 4.0. The source revision is [4d334ac8268cf38d5e2e8156070afbd32c7476fd](https://huggingface.co/datasets/naplabdataset/mov-aad/tree/4d334ac8268cf38d5e2e8156070afbd32c7476fd). The same license applies to this EEG export. See LICENSE for the terms.
 
+The [dataset card at this revision](https://huggingface.co/datasets/naplabdataset/mov-aad/blob/4d334ac8268cf38d5e2e8156070afbd32c7476fd/README.md) lists the license as `cc-by-4.0`. Its access section describes the upload as ongoing, but the public [multi-conversation folder](https://huggingface.co/datasets/naplabdataset/mov-aad/tree/4d334ac8268cf38d5e2e8156070afbd32c7476fd/MC/MC_recordings) contains the 50 MATLAB files used here. The separate Google Drive archive requires approval.
+
 The source card credits Xiaomin He, Vishal Choudhari, Tristan J. Spratt, Aarya Raghavan, Richard T. Lee and Nima Mesgarani. Their [Interspeech paper](https://doi.org/10.21437/Interspeech.2026-3556) describes the study and acquisition in sections 2.1–2.4.
 
 ## Task and scope
@@ -14,7 +16,9 @@ The label `task-movaad` denotes the multi-conversation condition (MC). Participa
 
 The 50 recordings contain 2,800 trials lasting 40 to 50 seconds each. Each BrainVision recording combines 56 trials into one 2,518-second stream (3,021,600 samples per channel). Each `events.tsv` file gives the onset and duration of the 56 trials in that stream, taken from the lengths of the source `data.eeg_raw` arrays. These events mark whole trials. They do not identify individual word repetitions or button presses. The BrainVision marker files themselves contain no trial boundaries. Trials were joined end to end, so the signal can jump at each boundary, and the sidecars set `RecordingType` to `discontinuous`. The source stores a 3-second baseline for each trial in a separate `baseline_3s_data` field, which this release does not include.
 
-The source also provides a separate `eeg_processed` field with filtering, detrending and channel interpolation. This release excludes that field, other physiological signals, gaze, audio, trajectories, behavioral responses, source scripts and the repeated-sentence, localization and single-conversation tasks. The participant table contains study labels with demographic fields marked `n/a`.
+To extract a trial, start at the zero-based `sample` in the events table and read `duration × 1200` samples per channel. The `onset` column measures seconds from the start of the joined recording. It excludes pauses between trials, so it cannot be used to recover elapsed session time.
+
+The source also provides a separate `eeg_processed` field with filtering, detrending and channel interpolation. This release excludes that field, other physiological signals, gaze, audio, trajectories, behavioral responses, source scripts and the repeated-sentence, localization and single-conversation tasks. The participant table contains numeric BIDS labels with demographic fields marked `n/a`.
 
 ## File layout
 
