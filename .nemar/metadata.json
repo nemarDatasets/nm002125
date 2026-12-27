@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOV-AAD: Multimodal Auditory Attention Dataset: EEG-only subset from the moving multi-conversation listening task",
-  "description": "MOV-AAD is a multimodal auditory attention decoding dataset. This derivative release provides unprocessed 64-channel EEG, recorded at 1200 Hz, from the multi-conversation task in BrainVision format. Participants followed a target conversation that started first while a competing conversation, starting three seconds later, moved in space against background noise. Fifty participants contribute 56 trials each, joined into one discontinuous recording per participant, for about 35 hours of EEG. Trial boundaries are given in the events tables.",
-  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. Participants attended to the conversation that began first and pressed a button when they heard a repeated word in it. A competing conversation began three seconds later, and both streams moved in space against background noise. Trials of 40 to 50 seconds were concatenated into one BrainVision recording per participant.",
+  "description": "This derivative dataset provides unprocessed 64-channel EEG, sampled at 1200 Hz, from 50 participants performing the multi-conversation task of the MOV-AAD auditory attention decoding study. Participants followed a target conversation while a competing conversation, with both streams moving in space against background noise, began three seconds later. Source trials are concatenated into one BrainVision recording per participant, about 34.97 hours in total, with trial boundaries given in the events tables.",
+  "methods_description": "EEG was recorded with a g.tec g.HIamp amplifier at 1200 Hz with a 60 Hz hardware notch filter. Participants followed the conversation that started first and pressed a button when they heard a repeated word in it. Each participant's 56 trials, lasting 40 to 50 seconds each, were joined end to end into one discontinuous recording, with trial onsets and durations stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,19 +22,18 @@
       "term": "auditory attention decoding"
     },
     {
-      "term": "Attention",
+      "term": "selective attention"
+    },
+    {
+      "term": "moving speakers"
+    },
+    {
+      "term": "multi-talker listening"
+    },
+    {
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "multi-talker speech"
-    },
-    {
-      "term": "moving conversations"
-    },
-    {
-      "term": "BrainVision"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -60,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "36.02 GB (102 files)"
+    "36.02 GB (101 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +70,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "68ebe1352934e49ceb8158ee3b5f191d8fad3f59f905a76f06d5fd11e228f3d4"
+  "source_hash": "dea980ae354a871d86a91ead404051b226836272e26516d1da68feea2b0bacb1"
 }
