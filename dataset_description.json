@@ -33,5 +33,6 @@
     "https://doi.org/10.21437/Interspeech.2026-3556"
   ],
   "Version": "1.0.12",
-  "HowToAcknowledge": "Cite the MOV-AAD dataset revision listed in SourceDatasets and the paper by He et al. (2026), MOV-AAD: A Large-Scale Multimodal Dataset for Auditory Attention Decoding During Moving Conversations, https://doi.org/10.21437/Interspeech.2026-3556."
+  "HowToAcknowledge": "Cite the MOV-AAD dataset revision listed in SourceDatasets and the paper by He et al. (2026), MOV-AAD: A Large-Scale Multimodal Dataset for Auditory Attention Decoding During Moving Conversations, https://doi.org/10.21437/Interspeech.2026-3556.",
+  "DatasetDOI": "10.82901/nemar.nm002125"
 }
