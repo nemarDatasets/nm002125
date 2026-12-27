@@ -1,4 +1,4 @@
-# MOV-AAD: Multimodal Auditory Attention Dataset
+# MOV-AAD: Multimodal Auditory Attention Dataset: EEG-only subset from the moving multi-conversation listening task
 
 This derivative dataset contains EEG from the MOV-AAD multi-conversation task in BrainVision format. The source provides the unprocessed EEG already cut into trials, and this release joins those trials into one recording per participant. Each of the 50 participants has one file series with 64 EEG channels at 1200 Hz. The 50 recordings contain 34.97 hours of EEG in total.
 
