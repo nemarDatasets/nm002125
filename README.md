@@ -6,9 +6,9 @@ This derivative dataset contains EEG from the MOV-AAD multi-conversation task in
 
 The [official MOV-AAD dataset](https://huggingface.co/datasets/naplabdataset/mov-aad) is available under CC BY 4.0. The source revision is [4d334ac8268cf38d5e2e8156070afbd32c7476fd](https://huggingface.co/datasets/naplabdataset/mov-aad/tree/4d334ac8268cf38d5e2e8156070afbd32c7476fd). The same license applies to this EEG export. See LICENSE for the terms.
 
-The [dataset card at this revision](https://huggingface.co/datasets/naplabdataset/mov-aad/blob/4d334ac8268cf38d5e2e8156070afbd32c7476fd/README.md) lists the license as `cc-by-4.0`. Its access section describes the upload as ongoing, but the public [multi-conversation folder](https://huggingface.co/datasets/naplabdataset/mov-aad/tree/4d334ac8268cf38d5e2e8156070afbd32c7476fd/MC/MC_recordings) contains the 50 MATLAB files used here. The separate Google Drive archive requires approval.
+The [dataset card at this revision](https://huggingface.co/datasets/naplabdataset/mov-aad/blob/4d334ac8268cf38d5e2e8156070afbd32c7476fd/README.md) lists the license as `cc-by-4.0`. Its access section describes the upload as ongoing, but the public [multi-conversation folder](https://huggingface.co/datasets/naplabdataset/mov-aad/tree/4d334ac8268cf38d5e2e8156070afbd32c7476fd/MC/MC_recordings) contains the 50 MATLAB files used here. The EEG in this export comes from the public Hugging Face release. The authors require approval for access to their separate Google Drive archive.
 
-The source card credits Xiaomin He, Vishal Choudhari, Tristan J. Spratt, Aarya Raghavan, Richard T. Lee and Nima Mesgarani. Their [Interspeech paper](https://doi.org/10.21437/Interspeech.2026-3556) describes the study and acquisition in sections 2.1–2.4.
+The source card credits Xiaomin He, Vishal Choudhari, Tristan J. Spratt, Aarya Raghavan, Richard T. Lee and Nima Mesgarani. When reusing these recordings, cite the dataset revision above and the [Interspeech paper](https://doi.org/10.21437/Interspeech.2026-3556). The DOI identifies the paper, which describes the study and acquisition in sections 2.1–2.4.
 
 ## Task and scope
 
